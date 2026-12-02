@@ -1,7 +1,7 @@
 # Individualni referentni intervali kreatinina: neuronska kvantilna regresija na podacima NHANES
 
 Završni projekt programa *Stručnjak/inja za umjetnu inteligenciju*, AI centar Lipik.
-Autorica: Elena, mag. med. biochem.
+Autorica: Elena
 
 ## Problem
 
