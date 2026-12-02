@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+statsmodels
+xgboost>=2.0
+torch
+matplotlib
+requests
+streamlit
