@@ -1,0 +1,5 @@
+model,coverage_%,below_%,above_%,width_umol_L,pinball_q025,pinball_q500,pinball_q975,pinball_mean
+Nonparametric,96.15,2.75,1.10,49.32,0.60,4.66,0.84,2.03
+Linear QR,96.15,2.75,1.10,47.18,0.58,4.56,0.80,1.98
+XGBoost,96.15,3.30,0.55,49.09,0.62,4.60,0.79,2.00
+MLP,95.60,2.20,2.20,45.29,0.59,4.68,0.79,2.02
